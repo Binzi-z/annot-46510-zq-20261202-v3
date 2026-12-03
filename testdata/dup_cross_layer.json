@@ -1,0 +1,19 @@
+{
+  "case_id": "dup-cross-layer",
+  "capacity": 0,
+  "pages": [
+    {"id": "P1", "layer": 1, "withdrawable": true},
+    {"id": "P1", "layer": 2, "withdrawable": true},
+    {"id": "P2", "layer": 1, "withdrawable": true},
+    {"id": "P3", "layer": 2, "withdrawable": true},
+    {"id": "P4", "layer": 3, "withdrawable": false},
+    {"id": "P5", "layer": 3, "withdrawable": true}
+  ],
+  "records": [
+    {"id": "R1", "layer": 1, "material": "M1", "pages": ["P1", "P2", "P2"]},
+    {"id": "R1", "layer": 2, "material": "M1", "pages": ["P1", "P3"]},
+    {"id": "R2", "layer": 3, "material": "M2", "pages": ["P4", "P5"]},
+    {"id": "R3", "layer": 2, "material": "M2", "pages": ["P1", "P4", "PX9"]},
+    {"id": "R4", "layer": 3, "material": "M2", "pages": ["P5", "P4"]}
+  ]
+}

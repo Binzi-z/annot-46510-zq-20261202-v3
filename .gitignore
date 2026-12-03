@@ -8,3 +8,9 @@
 __pycache__/
 artifacts/
 recordings/
+
+# 验收工具构建产物与运行期生成的报告/证书（输入夹具保留在 testdata/）
+/forensic.exe
+/forensic
+*.report.json
+*.cert.json

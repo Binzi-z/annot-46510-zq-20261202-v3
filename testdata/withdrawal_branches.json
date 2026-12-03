@@ -1,0 +1,22 @@
+{
+  "case_id": "withdrawal-branches",
+  "capacity": 0,
+  "pages": [
+    {"id": "SHARED", "layer": 1, "withdrawable": true},
+    {"id": "A1", "layer": 1, "withdrawable": true},
+    {"id": "A2", "layer": 2, "withdrawable": true},
+    {"id": "B1", "layer": 2, "withdrawable": true},
+    {"id": "B2", "layer": 3, "withdrawable": true},
+    {"id": "LOCK", "layer": 3, "withdrawable": false}
+  ],
+  "records": [
+    {"id": "FA-R1", "layer": 1, "material": "FRAGILE", "pages": ["SHARED", "A1"]},
+    {"id": "FA-R2", "layer": 2, "material": "FRAGILE", "pages": ["SHARED", "A2"]},
+    {"id": "IL-R1", "layer": 1, "material": "INTERLOCK", "pages": ["A1", "B1"]},
+    {"id": "IL-R2", "layer": 2, "material": "INTERLOCK", "pages": ["B1", "B2"]},
+    {"id": "IL-R3", "layer": 3, "material": "INTERLOCK", "pages": ["B2", "LOCK"]},
+    {"id": "IN-R1", "layer": 1, "material": "INDEP", "pages": ["A1", "LOCK"]},
+    {"id": "IN-R2", "layer": 2, "material": "INDEP", "pages": ["B1"]},
+    {"id": "IN-R3", "layer": 3, "material": "INDEP", "pages": ["B2"]}
+  ]
+}

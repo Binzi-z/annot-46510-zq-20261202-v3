@@ -1,0 +1,19 @@
+{
+  "case_id": "capacity-tie",
+  "capacity": 3,
+  "pages": [
+    {"id": "A1", "layer": 1, "withdrawable": true},
+    {"id": "A2", "layer": 2, "withdrawable": true},
+    {"id": "B1", "layer": 2, "withdrawable": true},
+    {"id": "B2", "layer": 3, "withdrawable": true},
+    {"id": "X",  "layer": 3, "withdrawable": true}
+  ],
+  "records": [
+    {"id": "MA-1", "layer": 1, "material": "M_A", "pages": ["A1"]},
+    {"id": "MA-2", "layer": 2, "material": "M_A", "pages": ["A2"]},
+    {"id": "MB-1", "layer": 2, "material": "M_B", "pages": ["B1"]},
+    {"id": "MB-2", "layer": 3, "material": "M_B", "pages": ["B2"]},
+    {"id": "MC-1", "layer": 1, "material": "M_C", "pages": ["X", "A1"]},
+    {"id": "MC-2", "layer": 3, "material": "M_C", "pages": ["X", "B2"]}
+  ]
+}
